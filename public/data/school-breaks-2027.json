@@ -1,8 +1,11 @@
 {
   "meta": {
     "schoolYear": "2026—2027",
-    "datasetUpdatedAt": "—",
-    "disclaimer": "2027学年寒假等假期数据尚未经用户确认入库；本页仅展示占位结构，不代表正式放假安排。"
+    "calendarYear": 2027,
+    "datasetUpdatedAt": "2026-12-01",
+    "disclaimer": "默认展示义务教育（小学、初中）区间。本数据集目前仅收录 2026—2027 学年已检索到的寒假起止（政府/主流媒体出处）；春假、暑假、秋假及未收录城市寒假为「待公布」，不推断日期。媒体来源标注 illustrative，请以各地教育局正式校历为准。",
+    "derivedFrom": "school-breaks-2026.json",
+    "winterResearchNote": "2027 寒假来自 Project 全网检索表（official 38 + media 17 市）"
   },
   "provinces": [
     {
@@ -17,26 +20,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-18",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202507/t20250704_4141331.html",
-          "updatedAt": "—",
+          "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202604/t20260417_4589659.html",
+          "updatedAt": "2026-04-17",
           "illustrative": false
         }
       ]
@@ -53,26 +56,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://tj.bendibao.com/edu/202617/164399.shtm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -89,26 +92,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://hbxw.hebnews.cn/news/583610.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -117,26 +120,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://hbxw.hebnews.cn/news/583610.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -145,26 +148,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://hbxw.hebnews.cn/news/583610.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -173,26 +176,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://hbxw.hebnews.cn/news/583610.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -201,26 +204,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://hbxw.hebnews.cn/news/583610.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -237,26 +240,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -265,26 +268,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -293,26 +296,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -321,26 +324,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -349,26 +352,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -385,26 +388,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -413,26 +416,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -441,26 +444,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -469,26 +472,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -497,26 +500,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -533,26 +536,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-15",
+              "end": "2027-02-28",
+              "note": "义务教育"
             }
           },
-          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
-          "updatedAt": "—",
+          "source": "https://jyj.shenyang.gov.cn/tzgg/202608/t20260828_5079694.html",
+          "updatedAt": "2026-08-28",
           "illustrative": false
         },
         {
@@ -561,26 +564,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -589,26 +592,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -617,26 +620,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -645,26 +648,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -681,26 +684,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-09",
+              "end": "2027-02-28",
+              "note": "义务教育"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": "http://jyj.changchun.gov.cn/gzdt/jyxw/202611/t20261124_3527403.html",
+          "updatedAt": "2026-11-24",
           "illustrative": false
         },
         {
@@ -709,26 +712,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -737,26 +740,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -765,26 +768,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -793,26 +796,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -829,26 +832,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -857,26 +860,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -885,26 +888,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -913,26 +916,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -941,26 +944,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -977,26 +980,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_05/20250418/13e7f8c39763419cb70972d1d409b721.html",
-          "updatedAt": "—",
+          "source": "https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_05/20260605/19ca2cb2e10a47fe86047bcc0bfdd0e8.html",
+          "updatedAt": "2026-06-05",
           "illustrative": false
         }
       ]
@@ -1013,26 +1016,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://edu.nanjing.gov.cn/xwdt/yw/202602/t20260226_5796293.html",
-          "updatedAt": "—",
+          "source": "http://www.jiangning.gov.cn/hdjl/rdwthb/jy/202610/t20261015_6019571.html",
+          "updatedAt": "2026-10-15",
           "illustrative": false
         },
         {
@@ -1041,26 +1044,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1069,26 +1072,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1097,26 +1100,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1125,26 +1128,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1153,26 +1156,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1181,26 +1184,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1209,26 +1212,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1237,26 +1240,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1265,26 +1268,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1293,26 +1296,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1321,26 +1324,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.lyg.gov.cn/zglygzfmhwz/rdhy/content/d36d64d1-67e8-4f16-a255-694e53d2b2b4.shtml",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -1349,26 +1352,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-27",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
-          "updatedAt": "—",
+          "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/b6d4b040992a495cadf1379358e08439.shtml",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         }
       ]
@@ -1385,27 +1388,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "宁波市",
@@ -1413,27 +1416,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "温州市",
@@ -1441,27 +1444,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-28",
+              "end": "2027-02-21",
+              "note": "义务教育；结束日依省内多数2/22开学前一日（见潮新闻报道）"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "嘉兴市",
@@ -1469,27 +1472,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "湖州市",
@@ -1497,27 +1500,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://epaper.zjjyzx.com.cn/html/2026-09/08/content_155847_3818335.htm",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "绍兴市",
@@ -1525,27 +1528,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "金华市",
@@ -1553,27 +1556,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "衢州市",
@@ -1581,27 +1584,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "舟山市",
@@ -1609,27 +1612,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.cztv.com/newsDetail/894841",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "台州市",
@@ -1637,27 +1640,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         },
         {
           "name": "丽水市",
@@ -1665,27 +1668,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-30",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://cs.zjol.com.cn/kzl/202611/t20261116_32029378.shtml",
+          "updatedAt": "2026-11-16",
+          "illustrative": true
         }
       ]
     },
@@ -1701,26 +1704,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://view.inews.qq.com/a/20251223A050RX00",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1729,26 +1732,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://jyj.wuhu.gov.cn/openness/public/6596321/40159645.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1757,26 +1760,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://view.inews.qq.com/a/20251223A050RX00",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1785,26 +1788,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://view.inews.qq.com/a/20251223A050RX00",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1813,26 +1816,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://view.inews.qq.com/a/20251223A050RX00",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -1849,26 +1852,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-28",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.chinanews.com.cn/edu/2026/10-10/10709987.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202606/t20260625_5338330.htm",
+          "updatedAt": "2026-06-25",
           "illustrative": false
         },
         {
@@ -1877,26 +1880,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1905,26 +1908,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1933,26 +1936,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -1961,26 +1964,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-28",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
-          "updatedAt": "—",
+          "source": "https://jyj.longyan.gov.cn/zwgk/zcwj/202606/t20260629_2299446.htm",
+          "updatedAt": "2026-06-29",
           "illustrative": false
         }
       ]
@@ -1997,26 +2000,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "https://www.ganxian.gov.cn/gxqxxgk/c110759/202608/00ce09c040de470b839c593d461a82f6.shtml",
+          "updatedAt": "2026-08-01",
           "illustrative": false
         },
         {
@@ -2025,26 +2028,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "https://www.ganxian.gov.cn/gxqxxgk/c110759/202608/00ce09c040de470b839c593d461a82f6.shtml",
+          "updatedAt": "2026-08-01",
           "illustrative": false
         },
         {
@@ -2053,26 +2056,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "https://www.ganxian.gov.cn/gxqxxgk/c110759/202608/00ce09c040de470b839c593d461a82f6.shtml",
+          "updatedAt": "2026-08-01",
           "illustrative": false
         },
         {
@@ -2081,26 +2084,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "https://www.ganxian.gov.cn/gxqxxgk/c110759/202608/00ce09c040de470b839c593d461a82f6.shtml",
+          "updatedAt": "2026-08-01",
           "illustrative": false
         },
         {
@@ -2109,26 +2112,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "https://www.ganxian.gov.cn/gxqxxgk/c110759/202608/00ce09c040de470b839c593d461a82f6.shtml",
+          "updatedAt": "2026-08-01",
           "illustrative": false
         }
       ]
@@ -2145,27 +2148,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.thepaper.cn/newsDetail_forward_34368996",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "https://jidong.sdnews.com.cn/lwxw/202608/t20260826_4728712.htm",
+          "updatedAt": "2026-08-26",
+          "illustrative": true
         },
         {
           "name": "青岛市",
@@ -2173,26 +2176,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-25",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://edu.qingdao.gov.cn/tzgg/202506/t20250610_9645107.shtml",
-          "updatedAt": "—",
+          "source": "http://edu.qingdao.gov.cn/tzgg/202606/t20260605_10627710.shtml",
+          "updatedAt": "2026-06-05",
           "illustrative": false
         },
         {
@@ -2201,26 +2204,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "http://www.sd.xinhuanet.com/20261105/1f92ac0528c748109be379d44f430101/c.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2229,26 +2232,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.bjnews.com.cn/detail/1788861233019667.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2257,26 +2260,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.linyi.gov.cn/info/6418/503099.htm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -2293,26 +2296,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://zzjy.zhengzhou.gov.cn/gzdt/9834884.jhtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2321,26 +2324,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2349,26 +2352,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2377,26 +2380,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2405,26 +2408,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -2441,26 +2444,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://m.cnhubei.com/content/2025-09/02/content_19468079.html",
-          "updatedAt": "—",
+          "source": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+          "updatedAt": "2026-11-18",
           "illustrative": false
         },
         {
@@ -2469,26 +2472,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://feng.ifeng.com/c/8xULd4M7i9H",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2497,26 +2500,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2525,26 +2528,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2553,26 +2556,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
+              "start": "2027-01-20",
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "义务教育；原文未列出寒假结束日"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": "http://jyh.huangshi.gov.cn/pub/hstsw/tqkx/202608/t20260828_1354454.html",
+          "updatedAt": "2026-08-28",
           "illustrative": false
         },
         {
@@ -2581,26 +2584,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -2617,26 +2620,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2645,26 +2648,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2673,26 +2676,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2701,26 +2704,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -2729,26 +2732,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -2765,26 +2768,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.gz.gov.cn/zfjg/gzsjyj/tzgg/content/post_10330220.html",
-          "updatedAt": "—",
+          "source": "https://www.yunfu.gov.cn/jyj/bjgz/jcjy/content/post_2012652.html",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -2793,26 +2796,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.chinanews.com.cn/edu/2026/10-10/10709987.shtml",
-          "updatedAt": "—",
+          "source": "https://www.dpxq.gov.cn/dpjywsjkj/gkmlpt/content/12/12943/post_12943479.html",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -2821,26 +2824,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
-          "updatedAt": "—",
+          "source": "https://www.yunfu.gov.cn/jyj/bjgz/jcjy/content/post_2012652.html",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -2849,26 +2852,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202510/24/c11845344.html",
-          "updatedAt": "—",
+          "source": "https://www.dg.gov.cn/dgmcz/gkmlpt/content/4/4547/post_4547122.html",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         },
         {
@@ -2877,26 +2880,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202510/24/c11845344.html",
-          "updatedAt": "—",
+          "source": "https://www.shanwei.gov.cn/swjyj/ywyw/tpxw/content/post_1249490.html",
+          "updatedAt": "2026-06-01",
           "illustrative": false
         }
       ]
@@ -2913,27 +2916,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "http://nn.bendibao.com/edu/2021219/54473.shtm",
+          "updatedAt": "2026-06-01",
+          "illustrative": true
         },
         {
           "name": "柳州市",
@@ -2941,27 +2944,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "http://nn.bendibao.com/edu/2021219/54473.shtm",
+          "updatedAt": "2026-06-01",
+          "illustrative": true
         },
         {
           "name": "桂林市",
@@ -2969,27 +2972,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "http://nn.bendibao.com/edu/2021219/54473.shtm",
+          "updatedAt": "2026-06-01",
+          "illustrative": true
         },
         {
           "name": "玉林市",
@@ -2997,27 +3000,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "http://nn.bendibao.com/edu/2021219/54473.shtm",
+          "updatedAt": "2026-06-01",
+          "illustrative": true
         },
         {
           "name": "百色市",
@@ -3025,27 +3028,27 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-23",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
-          "illustrative": false
+          "source": "http://nn.bendibao.com/edu/2021219/54473.shtm",
+          "updatedAt": "2026-06-01",
+          "illustrative": true
         }
       ]
     },
@@ -3061,26 +3064,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-16",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.haikou.gov.cn/hksjyj/zwdt/202607/d798fbe637aa41b9bbc9a83e8b99a285.shtml",
+          "updatedAt": "2026-07-01",
           "illustrative": false
         },
         {
@@ -3089,26 +3092,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-16",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.haikou.gov.cn/hksjyj/zwdt/202607/d798fbe637aa41b9bbc9a83e8b99a285.shtml",
+          "updatedAt": "2026-07-01",
           "illustrative": false
         },
         {
@@ -3117,26 +3120,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-16",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.haikou.gov.cn/hksjyj/zwdt/202607/d798fbe637aa41b9bbc9a83e8b99a285.shtml",
+          "updatedAt": "2026-07-01",
           "illustrative": false
         },
         {
@@ -3145,26 +3148,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-16",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.haikou.gov.cn/hksjyj/zwdt/202607/d798fbe637aa41b9bbc9a83e8b99a285.shtml",
+          "updatedAt": "2026-07-01",
           "illustrative": false
         },
         {
@@ -3173,26 +3176,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-16",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
-          "updatedAt": "—",
+          "source": "https://jyj.haikou.gov.cn/hksjyj/zwdt/202607/d798fbe637aa41b9bbc9a83e8b99a285.shtml",
+          "updatedAt": "2026-07-01",
           "illustrative": false
         }
       ]
@@ -3209,26 +3212,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
-              "start": null,
-              "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "start": "2027-01-19",
+              "end": "2027-02-21",
+              "note": "义务教育"
             }
           },
-          "source": "https://jw.cq.gov.cn/zwxx_209/gggs/202506/t20250625_14744176.html",
-          "updatedAt": "—",
+          "source": "http://cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202608/t20260825_15977992.html",
+          "updatedAt": "2026-08-25",
           "illustrative": false
         }
       ]
@@ -3245,26 +3248,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3273,26 +3276,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3301,26 +3304,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3329,26 +3332,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3357,26 +3360,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3385,26 +3388,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://cbgc.scol.com.cn/news/7953501",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -3421,26 +3424,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3449,26 +3452,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3477,26 +3480,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3505,26 +3508,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3533,26 +3536,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -3569,26 +3572,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3597,26 +3600,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3625,26 +3628,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3653,26 +3656,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3681,26 +3684,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -3717,26 +3720,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3745,26 +3748,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3773,26 +3776,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3801,26 +3804,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3829,26 +3832,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -3865,26 +3868,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3893,26 +3896,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://news.qq.com/rain/a/20250531A03NDX00",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3921,26 +3924,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://xa.bendibao.com/edu/jiaoyuzixun/list16.htm",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3949,26 +3952,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -3977,26 +3980,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4013,26 +4016,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4041,26 +4044,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4069,26 +4072,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4097,26 +4100,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4125,26 +4128,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4161,26 +4164,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4189,26 +4192,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4217,26 +4220,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4245,26 +4248,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4273,26 +4276,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4309,26 +4312,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4337,26 +4340,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4365,26 +4368,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4393,26 +4396,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4421,26 +4424,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4457,26 +4460,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4485,26 +4488,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4513,26 +4516,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4541,26 +4544,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         },
         {
@@ -4569,26 +4572,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4605,26 +4608,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.edb.gov.hk/",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]
@@ -4641,26 +4644,26 @@
             "spring": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年春假日期待公布"
             },
             "summer": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年暑假日期待公布"
             },
             "autumn": {
               "start": null,
               "end": null,
-              "note": "待公布"
+              "note": "2026—2027学年秋假日期待公布"
             },
             "winter": {
               "start": null,
               "end": null,
-              "note": "2027寒假待用户确认数据源后入库"
+              "note": "2026—2027学年寒假日期待公布"
             }
           },
-          "source": "https://www.dsedj.gov.mo/",
-          "updatedAt": "—",
+          "source": null,
+          "updatedAt": null,
           "illustrative": false
         }
       ]

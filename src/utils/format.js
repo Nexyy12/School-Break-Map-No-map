@@ -1,3 +1,6 @@
+/** Calendar order within the school year: 寒假 → 春假 → 暑假 → 秋假 */
+export const BREAK_ORDER = ['winter', 'spring', 'summer', 'autumn']
+
 const BREAK_LABELS = {
   spring: '春假',
   summer: '暑假',

@@ -6,7 +6,7 @@ import DateBreakCityList from './components/DateBreakCityList'
 import { useI18n } from './i18n/I18nContext'
 import './App.css'
 
-const YEAR_OPTIONS = [2025, 2026]
+const YEAR_OPTIONS = [2025, 2026, 2027]
 
 export default function App() {
   const { t } = useI18n()

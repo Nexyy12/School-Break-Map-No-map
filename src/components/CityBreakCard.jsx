@@ -1,11 +1,9 @@
-import { formatDateRange } from '../utils/format'
+import { BREAK_ORDER, formatDateRange } from '../utils/format'
 import { useI18n } from '../i18n/I18nContext'
 import {
   getCityDisplayName,
   getProvinceDisplayNameByCode,
 } from '../utils/placeNames'
-
-const BREAK_ORDER = ['spring', 'summer', 'autumn', 'winter']
 
 function cityHasUncertainBreaks(city) {
   return BREAK_ORDER.some((key) => city.breaks?.[key]?.uncertain)

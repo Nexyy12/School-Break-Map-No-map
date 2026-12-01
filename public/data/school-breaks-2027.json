@@ -1,0 +1,4669 @@
+{
+  "meta": {
+    "schoolYear": "2026—2027",
+    "datasetUpdatedAt": "—",
+    "disclaimer": "2027学年寒假等假期数据尚未经用户确认入库；本页仅展示占位结构，不代表正式放假安排。"
+  },
+  "provinces": [
+    {
+      "code": "BJ",
+      "name": "北京",
+      "mapName": "北京市",
+      "svgName": "Beijing",
+      "cities": [
+        {
+          "name": "北京市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202507/t20250704_4141331.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "TJ",
+      "name": "天津",
+      "mapName": "天津市",
+      "svgName": "Tianjin",
+      "cities": [
+        {
+          "name": "天津市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://tj.bendibao.com/edu/202617/164399.shtm",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HE",
+      "name": "河北",
+      "mapName": "河北省",
+      "svgName": "Hebei",
+      "cities": [
+        {
+          "name": "石家庄市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://hbxw.hebnews.cn/news/583610.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "唐山市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://hbxw.hebnews.cn/news/583610.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "保定市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://hbxw.hebnews.cn/news/583610.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "邯郸市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://hbxw.hebnews.cn/news/583610.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "廊坊市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://hbxw.hebnews.cn/news/583610.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "SX",
+      "name": "山西",
+      "mapName": "山西省",
+      "svgName": "Shanxi",
+      "cities": [
+        {
+          "name": "太原市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "大同市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "运城市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "临汾市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "长治市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "内蒙古",
+      "mapName": "内蒙古自治区",
+      "svgName": "Nei Mongol",
+      "cities": [
+        {
+          "name": "呼和浩特市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "包头市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "鄂尔多斯市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "赤峰市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "呼伦贝尔市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "LN",
+      "name": "辽宁",
+      "mapName": "辽宁省",
+      "svgName": "Liaoning",
+      "cities": [
+        {
+          "name": "沈阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "大连市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "鞍山市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "锦州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "抚顺市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.shenyang.gov.cn/jyyw/202508/t20250827_4895583.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "JL",
+      "name": "吉林",
+      "mapName": "吉林省",
+      "svgName": "Jilin",
+      "cities": [
+        {
+          "name": "长春市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "吉林市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "延边朝鲜族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "四平市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "通化市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HL",
+      "name": "黑龙江",
+      "mapName": "黑龙江省",
+      "svgName": "Heilongjiang",
+      "cities": [
+        {
+          "name": "哈尔滨市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "齐齐哈尔市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "大庆市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "牡丹江市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "佳木斯市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://hlj.people.com.cn/n2/2025/0825/c220005-41331353.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "SH",
+      "name": "上海",
+      "mapName": "上海市",
+      "svgName": "Shanghai",
+      "cities": [
+        {
+          "name": "上海市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_05/20250418/13e7f8c39763419cb70972d1d409b721.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "JS",
+      "name": "江苏",
+      "mapName": "江苏省",
+      "svgName": "Jiangsu",
+      "cities": [
+        {
+          "name": "南京市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://edu.nanjing.gov.cn/xwdt/yw/202602/t20260226_5796293.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "无锡市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "徐州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "常州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "苏州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "南通市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "扬州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "镇江市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "泰州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "盐城市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "淮安市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "连云港市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.lyg.gov.cn/zglygzfmhwz/rdhy/content/d36d64d1-67e8-4f16-a255-694e53d2b2b4.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宿迁市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://js.news.cn/20260128/4a3d8ca67cfd49949789d126bc5f6c9c/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "ZJ",
+      "name": "浙江",
+      "mapName": "浙江省",
+      "svgName": "Zhejiang",
+      "cities": [
+        {
+          "name": "杭州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宁波市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "温州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "嘉兴市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "湖州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://epaper.zjjyzx.com.cn/html/2026-09/08/content_155847_3818335.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "绍兴市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "金华市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "衢州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "舟山市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.cztv.com/newsDetail/894841",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "台州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "丽水市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.cnnb.com.cn/system/2026/09/03/030810930.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "AH",
+      "name": "安徽",
+      "mapName": "安徽省",
+      "svgName": "Anhui",
+      "cities": [
+        {
+          "name": "合肥市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://view.inews.qq.com/a/20251223A050RX00",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "芜湖市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jyj.wuhu.gov.cn/openness/public/6596321/40159645.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "蚌埠市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://view.inews.qq.com/a/20251223A050RX00",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "阜阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://view.inews.qq.com/a/20251223A050RX00",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "安庆市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://view.inews.qq.com/a/20251223A050RX00",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "FJ",
+      "name": "福建",
+      "mapName": "福建省",
+      "svgName": "Fujian",
+      "cities": [
+        {
+          "name": "福州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com.cn/edu/2026/10-10/10709987.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "厦门市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "泉州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "漳州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "龙岩市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://fjnews.fjsen.com/2025-08/07/content_32011866.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "JX",
+      "name": "江西",
+      "mapName": "江西省",
+      "svgName": "Jiangxi",
+      "cities": [
+        {
+          "name": "南昌市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "赣州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "九江市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "上饶市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宜春市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "山东",
+      "mapName": "山东省",
+      "svgName": "Shandong",
+      "cities": [
+        {
+          "name": "济南市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.thepaper.cn/newsDetail_forward_34368996",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "青岛市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://edu.qingdao.gov.cn/tzgg/202506/t20250610_9645107.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "烟台市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://www.sd.xinhuanet.com/20261105/1f92ac0528c748109be379d44f430101/c.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "潍坊市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.bjnews.com.cn/detail/1788861233019667.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "临沂市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.linyi.gov.cn/info/6418/503099.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HA",
+      "name": "河南",
+      "mapName": "河南省",
+      "svgName": "Henan",
+      "cities": [
+        {
+          "name": "郑州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://zzjy.zhengzhou.gov.cn/gzdt/9834884.jhtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "洛阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "南阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "新乡市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "商丘市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://m.thepaper.cn/newsDetail_forward_32345165",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HB",
+      "name": "湖北",
+      "mapName": "湖北省",
+      "svgName": "Hubei",
+      "cities": [
+        {
+          "name": "武汉市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://m.cnhubei.com/content/2025-09/02/content_19468079.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "恩施土家族苗族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://feng.ifeng.com/c/8xULd4M7i9H",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "襄阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宜昌市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "黄石市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "荆州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HN",
+      "name": "湖南",
+      "mapName": "湖南省",
+      "svgName": "Hunan",
+      "cities": [
+        {
+          "name": "长沙市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "株洲市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "衡阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "岳阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "常德市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "GD",
+      "name": "广东",
+      "mapName": "广东省",
+      "svgName": "Guangdong",
+      "cities": [
+        {
+          "name": "广州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gz.gov.cn/zfjg/gzsjyj/tzgg/content/post_10330220.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "深圳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com.cn/edu/2026/10-10/10709987.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "佛山市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.chinanews.com/sh/2026/10-24/10720330.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "东莞市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202510/24/c11845344.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "惠州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202510/24/c11845344.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "GX",
+      "name": "广西",
+      "mapName": "广西壮族自治区",
+      "svgName": "Guangxi Zhuang",
+      "cities": [
+        {
+          "name": "南宁市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "柳州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "桂林市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "玉林市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "百色市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "海南",
+      "mapName": "海南省",
+      "svgName": "Hainan",
+      "cities": [
+        {
+          "name": "海口市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "三亚市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "儋州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "琼海市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "文昌市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "http://news.hainan.net/edu/2026/01/06/4800867.shtml",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "CQ",
+      "name": "重庆",
+      "mapName": "重庆市",
+      "svgName": "Chongqing",
+      "cities": [
+        {
+          "name": "重庆市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://jw.cq.gov.cn/zwxx_209/gggs/202506/t20250625_14744176.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "四川",
+      "mapName": "四川省",
+      "svgName": "Sichuan",
+      "cities": [
+        {
+          "name": "成都市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "绵阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "南充市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宜宾市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "泸州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "德阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://cbgc.scol.com.cn/news/7953501",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "GZ",
+      "name": "贵州",
+      "mapName": "贵州省",
+      "svgName": "Guizhou",
+      "cities": [
+        {
+          "name": "贵阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "遵义市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "六盘水市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "毕节市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "黔东南苗族侗族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.gywb.cn/pages/web/2025/06/12/afff65f17c4f4f57bb67a376de278153.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "YN",
+      "name": "云南",
+      "mapName": "云南省",
+      "svgName": "Yunnan",
+      "cities": [
+        {
+          "name": "昆明市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "曲靖市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "大理白族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "红河哈尼族彝族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "玉溪市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "XZ",
+      "name": "西藏",
+      "mapName": "西藏自治区",
+      "svgName": "Xizang (Tibet) ",
+      "cities": [
+        {
+          "name": "拉萨市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "日喀则市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "林芝市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "昌都市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "山南市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "陕西",
+      "mapName": "陕西省",
+      "svgName": "Shaanxi",
+      "cities": [
+        {
+          "name": "西安市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "榆林市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://news.qq.com/rain/a/20250531A03NDX00",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "汉中市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://xa.bendibao.com/edu/jiaoyuzixun/list16.htm",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "咸阳市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "宝鸡市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "GS",
+      "name": "甘肃",
+      "mapName": "甘肃省",
+      "svgName": "Gansu",
+      "cities": [
+        {
+          "name": "兰州市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "天水市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "酒泉市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "张掖市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "武威市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "QH",
+      "name": "青海",
+      "mapName": "青海省",
+      "svgName": "Quinghai",
+      "cities": [
+        {
+          "name": "西宁市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "海东市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "海西蒙古族藏族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "玉树藏族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "格尔木市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "NX",
+      "name": "宁夏",
+      "mapName": "宁夏回族自治区",
+      "svgName": "Ningxia Hui",
+      "cities": [
+        {
+          "name": "银川市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "石嘴山市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "吴忠市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "固原市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "中卫市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "XJ",
+      "name": "新疆",
+      "mapName": "新疆维吾尔自治区",
+      "svgName": "Xinjiang Uygur",
+      "cities": [
+        {
+          "name": "乌鲁木齐市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "喀什地区",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "伊犁哈萨克自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "昌吉回族自治州",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        },
+        {
+          "name": "克拉玛依市",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://static.nfnews.com/content/202508/16/c11628864.html",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "香港",
+      "mapName": "香港特别行政区",
+      "svgName": "Hong Kong",
+      "cities": [
+        {
+          "name": "香港",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.edb.gov.hk/",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "澳门",
+      "mapName": "澳门特别行政区",
+      "svgName": "Macau",
+      "cities": [
+        {
+          "name": "澳门",
+          "breaks": {
+            "spring": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "summer": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "autumn": {
+              "start": null,
+              "end": null,
+              "note": "待公布"
+            },
+            "winter": {
+              "start": null,
+              "end": null,
+              "note": "2027寒假待用户确认数据源后入库"
+            }
+          },
+          "source": "https://www.dsedj.gov.mo/",
+          "updatedAt": "—",
+          "illustrative": false
+        }
+      ]
+    }
+  ]
+}

@@ -4,10 +4,9 @@ import {
   formatHeatmapDateHeader,
   heatCellBackground,
 } from '../utils/heatmap'
+import { BREAK_ORDER } from '../utils/format'
 import { getProvinceDisplayNameByCode } from '../utils/placeNames'
 import { useI18n } from '../i18n/I18nContext'
-
-const BREAK_OPTIONS = ['spring', 'summer', 'autumn', 'winter']
 
 export default function BreakHeatmap({
   provinces,
@@ -216,7 +215,7 @@ function PeriodPicker({ breakKey, onChange }) {
 
   return (
     <div className="heatmap-period" role="radiogroup" aria-label={t('heatmap.periodAriaLabel')}>
-      {BREAK_OPTIONS.map((key) => (
+      {BREAK_ORDER.map((key) => (
         <label key={key} className="heatmap-period__option">
           <input
             type="radio"

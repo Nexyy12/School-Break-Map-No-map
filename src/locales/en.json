@@ -51,7 +51,7 @@
   },
   "detailPanel": {
     "ariaLabel": "Break details",
-    "placeholder": "Select a province on the left to view spring, summer, autumn, and winter breaks for its cities."
+    "placeholder": "Select a province on the left to view winter, spring, summer, and autumn breaks for its cities."
   },
   "dateBreakList": {
     "ariaLabel": "Cities on break for selected date",

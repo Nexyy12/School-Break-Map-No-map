@@ -30,6 +30,7 @@
   "heatmap": {
     "ariaLabel": "假期热力图",
     "title": "假期热力图",
+    "incompleteDataNote": "（根据未完全公布数据）",
     "empty": "当前假期类型（{{season}}）暂无有效日期数据。",
     "rangeHintBase": "{{season}} · {{start}} 至 {{end}} · 每日格子为该省城市在假人数（周末衔接日已计入热力图统计）",
     "selectedHint": "· 已选 {{date}}，下方展示该日放假城市",

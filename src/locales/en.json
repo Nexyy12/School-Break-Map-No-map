@@ -30,6 +30,7 @@
   "heatmap": {
     "ariaLabel": "School break heatmap",
     "title": "Break heatmap",
+    "incompleteDataNote": "(Based on incompletely published data)",
     "empty": "No date range available for {{season}}.",
     "rangeHintBase": "{{season}} · {{start}} to {{end}} · Each cell shows cities on break in that province (bridge weekends included)",
     "selectedHint": "· Selected {{date}} — cities on break listed below",

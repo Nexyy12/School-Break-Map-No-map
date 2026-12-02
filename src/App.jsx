@@ -22,7 +22,7 @@ export default function App() {
     let cancelled = false
     setLoading(true)
     setError(null)
-    fetch(`/data/school-breaks-${year}.json`)
+    fetch(`${import.meta.env.BASE_URL}data/school-breaks-${year}.json`)
       .then((res) => {
         if (!res.ok) {
           const err = new Error('load-failed')

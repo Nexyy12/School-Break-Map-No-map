@@ -9,6 +9,7 @@ import { getProvinceDisplayNameByCode } from '../utils/placeNames'
 import { useI18n } from '../i18n/I18nContext'
 
 export default function BreakHeatmap({
+  year,
   provinces,
   breakKey,
   onBreakKeyChange,
@@ -46,7 +47,14 @@ export default function BreakHeatmap({
   return (
     <section className="heatmap-section" aria-label={t('heatmap.ariaLabel')}>
       <div className="heatmap-section__head">
-        <h2 className="panel-title">{t('heatmap.title')}</h2>
+        <div className="heatmap-section__title-wrap">
+          <h2 className="panel-title">{t('heatmap.title')}</h2>
+          {year === 2027 && (
+            <span className="heatmap-section__data-note">
+              {t('heatmap.incompleteDataNote')}
+            </span>
+          )}
+        </div>
         <PeriodPicker breakKey={breakKey} onChange={onBreakKeyChange} />
       </div>
       {dates.length === 0 ? (

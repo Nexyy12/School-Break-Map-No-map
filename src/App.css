@@ -278,8 +278,21 @@
   margin-bottom: 0.35rem;
 }
 
+.heatmap-section__title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.5rem;
+}
+
 .heatmap-section__head .panel-title {
   margin: 0;
+}
+
+.heatmap-section__data-note {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #64748b;
 }
 
 .heatmap-period {

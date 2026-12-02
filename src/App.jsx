@@ -7,10 +7,11 @@ import { useI18n } from './i18n/I18nContext'
 import './App.css'
 
 const YEAR_OPTIONS = [2025, 2026, 2027]
+const DEFAULT_YEAR = Math.max(...YEAR_OPTIONS)
 
 export default function App() {
   const { t } = useI18n()
-  const [year, setYear] = useState(2026)
+  const [year, setYear] = useState(DEFAULT_YEAR)
   const [data, setData] = useState(null)
   const [error, setError] = useState(null)
   const [selectedCode, setSelectedCode] = useState(null)
@@ -121,6 +122,7 @@ export default function App() {
       <main className="app-main">
         <div className="app-main__heatmap">
           <BreakHeatmap
+            year={year}
             provinces={data.provinces}
             breakKey={heatmapBreakKey}
             onBreakKeyChange={handleBreakKeyChange}
